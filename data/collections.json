@@ -69,6 +69,42 @@
       "service": "paper_cardboard",
       "time": "8:42am",
       "adjusted": false
+    },
+    {
+      "date": "2026-10-23",
+      "service": "recycling",
+      "time": "8:28am",
+      "adjusted": true
+    },
+    {
+      "date": "2026-10-15",
+      "service": "rubbish",
+      "time": "1:12pm",
+      "adjusted": false
+    },
+    {
+      "date": "2026-10-15",
+      "service": "paper_cardboard",
+      "time": "9:17am",
+      "adjusted": false
+    },
+    {
+      "date": "2026-10-08",
+      "service": "recycling",
+      "time": "11:03am",
+      "adjusted": false
+    },
+    {
+      "date": "2026-10-02",
+      "service": "paper_cardboard",
+      "time": "9:30am",
+      "adjusted": true
+    },
+    {
+      "date": "2026-10-01",
+      "service": "rubbish",
+      "time": "2:00pm",
+      "adjusted": false
     }
   ]
 }
