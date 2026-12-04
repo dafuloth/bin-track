@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27 21:16 UTC",
+  "updated_at": "2026-12-04 16:39 UTC",
   "updated_source": "workflow_dispatch",
   "next_collections": {
     "rubbish": {
@@ -9,13 +9,13 @@
       "adjusted": false
     },
     "recycling": {
-      "date": "2026-12-03",
+      "date": "2026-12-17",
       "frequency": "Every other Thursday",
       "status": null,
       "adjusted": false
     },
     "food_waste": {
-      "date": "2026-12-03",
+      "date": "2026-12-10",
       "frequency": "Every Thursday",
       "status": null,
       "adjusted": false
@@ -28,6 +28,18 @@
     }
   },
   "collections": [
+    {
+      "date": "2026-12-03",
+      "service": "recycling",
+      "time": "10:53am",
+      "adjusted": false
+    },
+    {
+      "date": "2026-12-03",
+      "service": "food_waste",
+      "time": "10:53am",
+      "adjusted": false
+    },
     {
       "date": "2026-11-26",
       "service": "rubbish",
