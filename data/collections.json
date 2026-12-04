@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-04 16:39 UTC",
-  "updated_source": "workflow_dispatch",
+  "updated_at": "2026-12-04 22:27 UTC",
+  "updated_source": "schedule",
   "next_collections": {
     "rubbish": {
       "date": "2026-12-10",
