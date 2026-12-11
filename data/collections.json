@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-04 22:27 UTC",
-  "updated_source": "schedule",
+  "updated_at": "2026-12-11 16:00 UTC",
+  "updated_source": "workflow_dispatch",
   "next_collections": {
     "rubbish": {
-      "date": "2026-12-10",
+      "date": "2026-12-23",
       "frequency": "Every other Thursday",
       "status": null,
-      "adjusted": false
+      "adjusted": true
     },
     "recycling": {
       "date": "2026-12-17",
@@ -15,19 +15,37 @@
       "adjusted": false
     },
     "food_waste": {
-      "date": "2026-12-10",
+      "date": "2026-12-17",
       "frequency": "Every Thursday",
       "status": null,
       "adjusted": false
     },
     "paper_cardboard": {
-      "date": "2026-12-10",
+      "date": "2026-12-23",
       "frequency": "Every other Thursday",
       "status": null,
-      "adjusted": false
+      "adjusted": true
     }
   },
   "collections": [
+    {
+      "date": "2026-12-10",
+      "service": "rubbish",
+      "time": "8:23am",
+      "adjusted": false
+    },
+    {
+      "date": "2026-12-10",
+      "service": "food_waste",
+      "time": "8:28am",
+      "adjusted": false
+    },
+    {
+      "date": "2026-12-10",
+      "service": "paper_cardboard",
+      "time": "8:28am",
+      "adjusted": false
+    },
     {
       "date": "2026-12-03",
       "service": "recycling",
